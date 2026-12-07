@@ -1,0 +1,10 @@
+{
+  "description": "Connect with a diverse network of mental health professionals across multiple countries, featuring enhanced profiles and premium services for users seeking support.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
