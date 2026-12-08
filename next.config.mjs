@@ -1,7 +1,12 @@
 import { createRequire } from 'node:module'
 
 const require = createRequire(import.meta.url)
-const packageAliases = require('./.figma/make/migrated-package-aliases.json')
+const { dependencies } = require('./package.json')
+const packageAliases = Object.fromEntries(
+  Object.entries(dependencies)
+    .filter(([, version]) => version.startsWith('npm:'))
+    .map(([alias, version]) => [version.slice(4), alias]),
+)
 
 const publicAwsKeys = [
   'VITE_AWS_REGION',
