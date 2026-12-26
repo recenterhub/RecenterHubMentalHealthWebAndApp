@@ -698,30 +698,16 @@
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
-    "jsx": "preserve",
+    "jsx": "react-jsx",
     "types": [
-      "node",
-      "web-bluetooth"
+      "node"
     ],
     "strict": true,
-    "noFallthroughCasesInSwitch": true,
-    "allowJs": true,
-    "incremental": true,
-    "esModuleInterop": true,
-    "plugins": [
-      {
-        "name": "next"
-      }
-    ]
+    "noFallthroughCasesInSwitch": true
   },
   "include": [
-    "app",
     "src",
-    "next-env.d.ts",
-    ".next/types/**/*.ts"
-  ],
-  "exclude": [
-    "node_modules",
-    "src/app/supabase/functions"
+    "vite.config.ts",
+    "vite.figma.config.ts"
   ]
 }

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Brain, Heart, Users, Shield, CheckCircle, Star, Award, Calendar, ArrowRight, Phone, Mail, MapPin, Clock, BookOpen, Video, MessageCircle, ChevronRight, Activity, UserCheck, FileText, Stethoscope } from 'lucide-react';
-import { ImageWithFallback } from './ImageWithFallback';
+import { ImageWithFallback } from './figma/ImageWithFallback';
 
 interface HomepageProps {
   onGetStarted: () => void;
